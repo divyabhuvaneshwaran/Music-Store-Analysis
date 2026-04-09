@@ -1,0 +1,11 @@
+customer_id,Customer_Name,country,email,Total_Invoices,Total_Tracks_Bought,Total_Spent,First_Purchase,Last_Purchase,Days_Active
+14,"Mark Philips",Canada,mphilips12@shaw.ca,10,30,29.7,"2017-10-22 00:00:00","2020-12-20 00:00:00",1155
+9,"Kara Nielsen",Denmark,kara.nielsen@jubii.dk,10,38,37.62,"2017-02-07 00:00:00","2020-01-29 00:00:00",1086
+56,"Diego GutiÃ©rrez",Argentina,diego.gutierrez@yahoo.ar,5,40,39.6,"2018-04-19 00:00:00","2020-07-05 00:00:00",808
+29,"Robert Brown",Canada,robbrown@shaw.ca,4,41,40.59,"2017-09-19 00:00:00","2020-12-08 00:00:00",1176
+47,"Lucas Mancini",Italy,lucas.mancini@yahoo.it,9,51,50.49,"2017-04-26 00:00:00","2020-10-06 00:00:00",1259
+19,"Tim Goyer",USA,tgoyer@apple.com,9,55,54.45,"2017-03-18 00:00:00","2020-04-14 00:00:00",1123
+8,"Daan Peeters",Belgium,daan_peeters@apple.be,7,61,60.39,"2017-07-22 00:00:00","2019-09-21 00:00:00",791
+10,"Eduardo Martins",Brazil,eduardo@woodstock.com.br,12,61,60.39,"2017-02-06 00:00:00","2020-06-25 00:00:00",1235
+31,"Martha Silk",Canada,marthasilk@gmail.com,11,63,62.37,"2017-01-10 00:00:00","2020-11-24 00:00:00",1414
+41,"Marc Dubois",France,marc.dubois@hotmail.com,9,65,64.35,"2018-01-09 00:00:00","2020-11-12 00:00:00",1038
